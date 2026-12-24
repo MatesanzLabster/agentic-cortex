@@ -1,0 +1,16 @@
+# Local reference files & scratchpad
+.local/
+.scratch/
+*:Zone.Identifier
+
+# Dependencies & build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Environment & OS
+.env
+.env.*
+.DS_Store
+*.log
